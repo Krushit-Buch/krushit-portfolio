@@ -150,7 +150,7 @@ export default function Hero() {
             </a>
             <a
               id="hero-linkedin"
-              href={`https://${LINKEDIN}`}
+              href={`${LINKEDIN}`}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn profile"
