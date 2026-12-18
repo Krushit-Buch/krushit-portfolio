@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 const GITHUB = "https://github.com/Krushit-Buch";
 const LINKEDIN = "https://linkedin.com/in/krushitvbuch";
 
-const RESUME_LINK = "/Resume/KrushitBuch Resume.pdf";
+const RESUME_LINK = "Resume/Krushit_Buch_Resume.pdf";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -58,7 +58,7 @@ export default function Hero() {
             custom={1}
             className="text-5xl sm:text-6xl font-bold text-white leading-tight"
           >
-            Krushit V Buch
+            Krushit Buch
           </motion.h1>
 
           <motion.div

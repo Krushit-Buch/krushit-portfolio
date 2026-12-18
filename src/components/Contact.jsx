@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 // Contact form powered by Formspree (https://formspree.io)
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/mlgqjnre";
 
-const RESUME_LINK = "/Resume/KrushitBuch Resume.pdf";
+const RESUME_LINK = "Resume/Krushit_Buch_Resume.pdf";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
