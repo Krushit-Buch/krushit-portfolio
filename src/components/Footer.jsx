@@ -67,7 +67,7 @@ export default function Footer() {
               onClick={(e) => handleNav(e, "#home")}
               className="flex items-center gap-2.5 w-fit group"
             >
-              <span className="text-white font-semibold text-sm">Krushit V Buch</span>
+              <span className="text-white font-semibold text-sm">Krushit Buch</span>
             </a>
             <p className="text-white/40 text-xs leading-relaxed max-w-xs">
               Flutter Developer. Building production-grade cross-platform mobile
@@ -143,7 +143,7 @@ export default function Footer() {
         {/* Bottom row — back to top */}
         <div className="flex items-center justify-between pt-6">
           <p className="text-white/20 text-xs font-mono">
-            Designed &amp; built by Krushit V Buch
+            Designed &amp; built by Krushit Buch
           </p>
           <a
             id="back-to-top"

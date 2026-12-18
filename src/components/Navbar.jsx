@@ -41,7 +41,7 @@ export default function Navbar() {
           className="flex items-center gap-2 group"
         >
           <span className="text-sm font-bold text-white/90 group-hover:text-white transition-colors hidden sm:block">
-            Krushit V Buch
+            Krushit Buch
           </span>
         </a>
 

@@ -1,4 +1,4 @@
-# Krushit V Buch — Developer Portfolio
+# Krushit Buch — Developer Portfolio
 
 A professional, recruiter-first developer portfolio website highlighting cross-platform mobile development experience and technical leadership. Designed with a dark aesthetic, custom typography, clean monospace details, and a single electric cyan accent.
 
@@ -6,7 +6,7 @@ A professional, recruiter-first developer portfolio website highlighting cross-p
 
 ## 👤 About the Developer
 
-**Krushit V Buch** is a results-driven Flutter Developer and mobile application engineer with over 2.5 years of experience building production-grade cross-platform apps across insurance, finance, POS, and SME ERP domains. 
+**Krushit Buch** is a results-driven Flutter Developer and mobile application engineer with over 2.5 years of experience building production-grade cross-platform apps across insurance, finance, POS, and SME ERP domains. 
 
 - **Core Expertise:** Flutter & Dart, Clean Architecture, State Management (Riverpod, BLoC, Provider), offline-first architectures, and production deployments.
 - **Leadership & Process:** Experienced Team Lead running sprint planning, mentorship, code reviews, and client communication.
@@ -83,6 +83,6 @@ src/
 
 ## ⚡ Key Customizations
 
-- **Assets:** The resume file is located at `public/Resume/KrushitBuch Resume.pdf`.
+- **Assets:** The resume file is located at `public/Resume/Krushit_Buch_Resume.pdf`.
 - **Favicon/Logo:** The site icon is configured at `public/Logo/logo_bb.jpg`.
 - **Formspree:** Integrated using form ID `mlgqjnre` inside `src/components/Contact.jsx`.
