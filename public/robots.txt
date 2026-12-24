@@ -2,4 +2,4 @@ User-agent: *
 
 Allow: /
 
-Sitemap: https://krushitvbuch.netlify.app/sitemap.xml
+Sitemap: https://krushitbuch.netlify.app/sitemap.xml
